@@ -1,0 +1,4 @@
+- [ ] Start project 1 backend (Node.js server on port 5000)
+- [ ] Start project 1 frontend (React app)
+- [ ] Start project 2 backend (Node.js server)
+- [ ] Start project 2 frontend (Vite app)
